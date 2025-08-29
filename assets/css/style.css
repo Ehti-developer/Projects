@@ -1,0 +1,62 @@
+ body {
+   background: #000;
+ 
+ }  
+ 
+ .exporSlider {
+        width: 100%;
+        align-items: center;
+      }
+   .exporSlider   .swiper-slide {
+        background-position: center;
+        background-size: cover;
+        width: 60%;
+       
+        border-radius: 20px;
+        overflow: hidden;
+      }
+   .exporSlider   .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+
+.exporSlider   .swiper-slide .project-info__wrap {
+   display: none;
+}
+.exporSlider   .swiper-slide.swiper-slide-active .project-info__wrap {
+
+    display: block;
+
+}
+
+.exporSlider   .swiper-slide.swiper-slide-active .project-info__wrap h3, 
+.exporSlider   .swiper-slide.swiper-slide-active .project-info__wrap p {
+
+   color: #fff;
+   
+} 
+
+.projects-slider-container {
+    position: relative;
+    /* max-width: 1320px; */
+   margin: 0 auto;
+   overflow: hidden;
+}
+.project-slide-fade {
+    width: 6.4rem;
+    position: absolute;
+}
+.project-slide-fade.is-left {
+    z-index: 2;
+    background:  linear-gradient(90deg, rgba(1, 0, 1, 0.00) 0%, rgba(1, 0, 1, 0.50) 10.25%, #000 100%);
+   inset: 0% auto 0% -15px;
+	rotate: 180deg;
+}
+
+.project-slide-fade.is-right {
+    z-index: 2;
+    background: linear-gradient(90deg, rgba(1, 0, 1, 0.00) 0%, rgba(1, 0, 1, 0.50) 10.25%, #000000 100%);
+   inset: 0% -15px 0% auto;
+}
